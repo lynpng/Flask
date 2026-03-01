@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Visualizador de Arquivos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📂 Visualizador Universal de Arquivos</h1>
+
+<div class="container">
+
+    <h2>Lista de Arquivos</h2>
+
+    <select id="filter">
+        <option value="all">Todos</option>
+        <option value=".txt">Texto (.txt)</option>
+        <option value=".pdf">PDF (.pdf)</option>
+        <option value="image">Imagens</option>
+    </select>
+
+    <button onclick="loadFiles()">Carregar Arquivos</button>
+
+    <ul id="fileList"></ul>
+
+    <hr>
+
+    <h2>Abrir Arquivo Manualmente</h2>
+
+    <input type="text" id="fileInput" placeholder="Digite o nome ex: exemplo.txt">
+    <button onclick="openFilePost()">Abrir</button>
+
+    <hr>
+
+    <h2>Visualizador</h2>
+
+    <div id="viewer">
+        <p>O arquivo será exibido aqui...</p>
+    </div>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
